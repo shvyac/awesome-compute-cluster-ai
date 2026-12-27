@@ -129,7 +129,7 @@ GPU からジョブ単位までのメトリクスです。AI による運用支�
 
 学習データなどの大きなファイルを共有するためのものです。
 
-- [XTXMarkets/ternfs](https://github.com/XTXMarkets/ternfs) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/XTXMarkets/ternfs.svg) - 変更されない大きなファイル向けの分散ファイルシステム。XTX Markets が自社の機械学習用に開発。
+- [XTXMarkets/ternfs](https://github.com/XTXMarkets/ternfs) ![](https://shvyac.github.io/b/XTXMarkets/ternfs.svg) - 変更されない大きなファイル向けの分散ファイルシステム。XTX Markets が自社の機械学習用に開発。
 
 ## 構築・管理
 

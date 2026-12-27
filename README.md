@@ -129,7 +129,7 @@ Run the same software stack on every node.
 
 Shared storage for training data and other large files.
 
-- [XTXMarkets/ternfs](https://github.com/XTXMarkets/ternfs) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/XTXMarkets/ternfs.svg) - Distributed file system for large immutable files, built by XTX Markets for its machine-learning workloads.
+- [XTXMarkets/ternfs](https://github.com/XTXMarkets/ternfs) ![](https://shvyac.github.io/b/XTXMarkets/ternfs.svg) - Distributed file system for large immutable files, built by XTX Markets for its machine-learning workloads.
 
 ## Deployment and Administration
 
