@@ -18,6 +18,7 @@ For general HPC tools, see [awesome-hpc](https://github.com/shvyac/awesome-hpc).
 - [Web Portals and Dashboards](#web-portals-and-dashboards)
 - [GPU and Cluster Monitoring](#gpu-and-cluster-monitoring)
 - [Containers and GPU Runtime](#containers-and-gpu-runtime)
+- [Storage and File Systems](#storage-and-file-systems)
 - [Deployment and Administration](#deployment-and-administration)
 - [Suggested Starting Points](#suggested-starting-points)
 - [Using AI Agents Safely](#using-ai-agents-safely)
@@ -123,6 +124,12 @@ Run the same software stack on every node.
 - [NVIDIA/pyxis](https://github.com/NVIDIA/pyxis) ![](https://shvyac.github.io/b/NVIDIA/pyxis.svg) - Container plugin for Slurm.
 - [NVIDIA/enroot](https://github.com/NVIDIA/enroot) ![](https://shvyac.github.io/b/NVIDIA/enroot.svg) - Turns container images into unprivileged sandboxes; often paired with Pyxis.
 - [NVIDIA/gpu-operator](https://github.com/NVIDIA/gpu-operator) ![](https://shvyac.github.io/b/NVIDIA/gpu-operator.svg) - Creates, configures and manages GPUs in Kubernetes.
+
+## Storage and File Systems
+
+Shared storage for training data and other large files.
+
+- [XTXMarkets/ternfs](https://github.com/XTXMarkets/ternfs) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/XTXMarkets/ternfs.svg) - Distributed file system for large immutable files, built by XTX Markets for its machine-learning workloads.
 
 ## Deployment and Administration
 

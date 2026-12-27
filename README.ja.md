@@ -18,6 +18,7 @@ HPC 全般のツールは [awesome-hpc](https://github.com/shvyac/awesome-hpc) �
 - [Web ポータル・ダッシュボード](#web-ポータルダッシュボード)
 - [GPU・クラスタ監視](#gpuクラスタ監視)
 - [コンテナ・GPU 実行環境](#コンテナgpu-実行環境)
+- [ストレージ・ファイルシステム](#ストレージファイルシステム)
 - [構築・管理](#構築管理)
 - [まず試す組み合わせ](#まず試す組み合わせ)
 - [安全に使うために](#安全に使うために)
@@ -123,6 +124,12 @@ GPU からジョブ単位までのメトリクスです。AI による運用支�
 - [NVIDIA/pyxis](https://github.com/NVIDIA/pyxis) ![](https://shvyac.github.io/b/NVIDIA/pyxis.svg) - Slurm 用のコンテナプラグイン。
 - [NVIDIA/enroot](https://github.com/NVIDIA/enroot) ![](https://shvyac.github.io/b/NVIDIA/enroot.svg) - コンテナイメージを特権不要のサンドボックスに変換。Pyxis と組で使うことが多い。
 - [NVIDIA/gpu-operator](https://github.com/NVIDIA/gpu-operator) ![](https://shvyac.github.io/b/NVIDIA/gpu-operator.svg) - Kubernetes 上の GPU を構成・管理。
+
+## ストレージ・ファイルシステム
+
+学習データなどの大きなファイルを共有するためのものです。
+
+- [XTXMarkets/ternfs](https://github.com/XTXMarkets/ternfs) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/XTXMarkets/ternfs.svg) - 変更されない大きなファイル向けの分散ファイルシステム。XTX Markets が自社の機械学習用に開発。
 
 ## 構築・管理
 
